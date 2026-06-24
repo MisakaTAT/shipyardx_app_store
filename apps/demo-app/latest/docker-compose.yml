@@ -1,0 +1,11 @@
+services:
+  demo-app:
+    image: nginx:alpine
+    container_name: ${CONTAINER_NAME}
+    restart: always
+    ports:
+      - "${PUBLISHED_PORT}:80"
+    environment:
+      - TZ=${TIME_ZONE}
+    volumes:
+      - ${DATA_PATH}/index.html:/usr/share/nginx/html/index.html:ro

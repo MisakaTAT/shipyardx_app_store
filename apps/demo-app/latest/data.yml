@@ -1,0 +1,26 @@
+additionalProperties:
+  formFields:
+    - envKey: PUBLISHED_PORT
+      default: "8080"
+      label:
+        zh: 映射端口
+        en: Published Port
+      required: true
+      type: text
+      rule: paramCommon
+    - envKey: DATA_PATH
+      default: "./data"
+      label:
+        zh: 数据目录
+        en: Data Path
+      required: true
+      type: text
+      rule: paramCommon
+    - envKey: TIME_ZONE
+      default: "Asia/Shanghai"
+      label:
+        zh: 时区
+        en: Time Zone
+      required: true
+      type: text
+      rule: paramCommon

@@ -1,0 +1,26 @@
+name: demo-app
+tags:
+  - Demo
+  - Utility
+title: Demo App
+description: 最小可用的示例应用
+additionalProperties:
+  key: demo-app
+  name: Demo App
+  tags:
+    - Demo
+    - Utility
+  shortDescZh: 一个用于验证应用商店流程的最小示例应用
+  shortDescEn: A minimal sample app for validating the app store flow
+  type: website
+  crossVersionUpdate: false
+  limit: 0
+  architectures:
+    - amd64
+    - arm64
+  description:
+    zh: 一个用于验证 ShipyardX 应用商店流程的最小示例应用。
+    en: A minimal sample app for validating the ShipyardX app store flow.
+  website: https://example.com
+  github: https://github.com/MisakaTAT/shipyardx_app_store
+  document: https://github.com/MisakaTAT/shipyardx_app_store
